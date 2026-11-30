@@ -1,8 +1,71 @@
 {
   "source": "cpsc",
   "topic_id": "portable-anxiety-relief",
-  "fetched_at": "2026-11-30T07:31:00.673Z",
+  "fetched_at": "2026-11-30T21:02:14.297Z",
   "items": [
+    {
+      "id": 11078,
+      "text": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "HOMEAL Adult Portable Bed Rails"
+    },
+    {
+      "id": 11073,
+      "text": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans — This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Justforjoyful Farm Animals Refrigerator Magnets"
+    },
+    {
+      "id": 11075,
+      "text": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs — This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1. The youth ATVs come in red and blue colors and have either “MXMOTO” and “MX49” or “MXRACING” and “MX49-A1” decals on the ATV’s main body. The ATVs have an identification plate with the model numbers “MX49-A2” or “MX49-A1” under the front fender attached to the frame. The recalled ATVs were sold with safety gear including chest protector, elbow pads, and knee pads.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "YATORP MXMOTO and MXRACING Youth All-Terrain Vehicles (ATVs)"
+    },
+    {
+      "id": 11076,
+      "text": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Easymake Adult Portable Bed Rails"
+    },
+    {
+      "id": 11077,
+      "text": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard — This recall involves the VerticalBase doorframe mounted support system designed to hold a climbing training hangboard for hanging exercises. The system includes safety clamps and the hangboard is sold separately. The products were sold as ASIN B0FNS2SNSX and EAN 3760305272935 which are printed on the side of the product packaging.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "YY Vertical VerticalBase Hangboard Doorway Mount Holders"
+    },
+    {
+      "id": 11074,
+      "text": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO — This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03. The detectors are 4-in-1 plug in CO and natural gas detectors. The KH158 model is rounded at the top and bottom and has a matte gray or a white plastic housing with a glossy black digital display in front. The Steadfast logo is printed on the front of units with gray housing. The GC03 model is rectangular, with a black housing and a glossy black digital display in front. The model number is located on the white label on the back (plug side).",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors"
+    },
+    {
+      "id": 11079,
+      "text": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard — This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
+      "timestamp": "2026-11-25T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Zero XB and XE Electric Off-Road Motorcycles"
+    },
     {
       "id": 11068,
       "text": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys — This recall involves CHE-US magnetic stick figure toys. The robot-shaped toys were sold in sets of five or 10 purple, blue, yellow, red and green stick figures. Each stick figure has four small magnets, one in each hand and foot. “X004N3MGCB” is printed on the back of the product packaging.",
