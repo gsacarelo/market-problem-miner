@@ -1,12 +1,12 @@
 {
   "source": "trends",
   "topic_id": "hydration-bottles-problems",
-  "fetched_at": "2026-12-04T08:56:23.169467Z",
+  "fetched_at": "2026-12-04T18:53:32.876958Z",
   "items": [
     {
-      "id": "hydration-bottles-problems:iot:water bottle hard to clean",
-      "text": "TRENDS: interest over time average (14d) for 'water bottle hard to clean' is 11.6",
-      "timestamp": "2026-12-04T08:56:22.862415Z",
+      "id": "hydration-bottles-problems:iot:bottle smell problem",
+      "text": "TRENDS: interest over time average (14d) for 'bottle smell problem' is 0.0",
+      "timestamp": "2026-12-04T18:53:31.022753Z",
       "lang": "en"
     }
   ]
