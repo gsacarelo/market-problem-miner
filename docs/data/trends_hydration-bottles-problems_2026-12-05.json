@@ -1,12 +1,24 @@
 {
   "source": "trends",
   "topic_id": "hydration-bottles-problems",
-  "fetched_at": "2026-12-05T13:09:42.350970Z",
+  "fetched_at": "2026-12-05T21:50:39.705252Z",
   "items": [
     {
+      "id": "hydration-bottles-problems:iot:water bottle leak review",
+      "text": "TRENDS: interest over time average (14d) for 'water bottle leak review' is 0.0",
+      "timestamp": "2026-12-05T21:50:36.246436Z",
+      "lang": "en"
+    },
+    {
+      "id": "hydration-bottles-problems:iot:bottle smell problem",
+      "text": "TRENDS: interest over time average (14d) for 'bottle smell problem' is 0.0",
+      "timestamp": "2026-12-05T21:50:37.358175Z",
+      "lang": "en"
+    },
+    {
       "id": "hydration-bottles-problems:iot:water bottle hard to clean",
-      "text": "TRENDS: interest over time average (14d) for 'water bottle hard to clean' is 0.5",
-      "timestamp": "2026-12-05T13:09:42.085708Z",
+      "text": "TRENDS: interest over time average (14d) for 'water bottle hard to clean' is 14.2",
+      "timestamp": "2026-12-05T21:50:39.276855Z",
       "lang": "en"
     }
   ]
