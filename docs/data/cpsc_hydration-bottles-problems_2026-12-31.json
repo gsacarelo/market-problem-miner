@@ -1,8 +1,80 @@
 {
   "source": "cpsc",
   "topic_id": "hydration-bottles-problems",
-  "fetched_at": "2026-12-31T02:21:47.913Z",
+  "fetched_at": "2026-12-31T20:51:21.042Z",
   "items": [
+    {
+      "id": 11124,
+      "text": "Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard — This recall involves Amazon Essentials Unisex Kids’ Garden Clogs, model number AEUC32089F25. The clogs are made of plastic molded EVA with ventilation holes on the sides and plastic rivets attached to the strap. They were sold in infant sizes 0 to 6 months and toddler sizes 6.5 to 11 in nine colors: black, blue, lavender, navy, pink, red, red/white/navy multi, tan and white. The shoe size and the manufacturing lot code C25112524BNX are printed on the strap.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Amazon Essentials Unisex Kids’ Garden Clogs"
+    },
+    {
+      "id": 11123,
+      "text": "Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Panta-branded adult portable bed rails. The single-bar metal bed rails have rounded dark gray foam rubber handle grips and a black fabric storage pouch. The bed rails measure about 39.57 inches tall by 12.4 inches wide and weigh about 6 pounds. “Panta” is printed on the rail’s storage pouch. This recall involves bedrails with a single bar only.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Panta Adult Portable Bed Rails"
+    },
+    {
+      "id": 11120,
+      "text": "Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban — This recall involves the CHAOZI0-branded Undertale Flower Plush Toys. The flower-shaped toys have yellow petals, a white face with a black mouth and black eyes, and a green stem. The toys have a clear plastic suction cup at the top.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "CHAOZI0 Undertale Flower Plush Toys"
+    },
+    {
+      "id": 11122,
+      "text": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear — This recall involves Jimonda-branded pajama sets. The long-sleeve top and matching pants pajamas were sold in pink, blue, green, brown and in sizes 7/8 through 12/13 years. “Jimonda” and the size are printed on the pajamas’ neck label.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Jimonda Children’s Pajama Sets"
+    },
+    {
+      "id": 11125,
+      "text": "Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys — This recall involves the Majabike 7-in-1 Montessori Baby Teething Toy Set. The set comes with a pull string teether toy, six soft blocks, six stacking cups, six stacking rings, six matching eggs, three suction spinners and a sensory exploration box with six blocks. The violative pull string teething toy has a yellow star-shaped disc with a yellow ball in the middle and six long, silicone pull strings of various colors running through the ball. “Model NO. PX40” is printed on the bottom of the product packaging.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40"
+    },
+    {
+      "id": 11126,
+      "text": "Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard — This recall involves Pearhead Christmas-themed teething toys. The teething toys are sold as a reindeer with model number 51318, and Santa with model number 51314. The model numbers are printed on the care tag sewn into the right side of the plush body and on the packaging card in the barcode section on the back. The reindeer teether has a tan and white body and a Santa hat, is holding a plush present, and has a white silicone bubble ring on one side. The Santa teether has a red velvet suit and a hat, holds a blue present, and has a white silicone bubble ring on one side.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Pearhead Reindeer and Santa Plush Teether Toys"
+    },
+    {
+      "id": 11121,
+      "text": "Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Siebenschläfer-branded adult portable bed rails, model HC033, for use on adult beds. The recalled bed rails are made of alloy steel with rounded gray foam rubber handle grips. The bed rails measure 20.8 inches tall by 29 inches wide. The bed rails have the model number “HC033” printed on a label located on the side of the bed rail handle.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Siebenschläfer Adult Portable Bed Rails, model HC033"
+    },
+    {
+      "id": 11119,
+      "text": "Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban — This recall involves the Vevor Kids Wiggle Car, model HD-6003S. The ride-on children’s toy is red and consists of tools, screws, PU wheels, a fabric seat, a footrest with red PVC plastic, an extension, a handlebar with red PVC plastic, a brake handle covered with black foam and a lengthened extension. The extension bar has the model number “HD-6003S” and a black and white sticker on it. The black and red seat is made of PVC and reads “WAVE ROLLER”. The retail box reads “VEVOR TOUGH TOOLS, HALF PRICE”.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Vevor Kid’s Wiggle Car Ride-on Toys"
+    },
     {
       "id": 11101,
       "text": "American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard — This recall involves Vuly Play’s home playground equipment: the Vuly Max 2.1 swing sets and the Quest 2.1 monkey bar playsets. Only the sets’ swing seat, sold individually as an add-on accessory and as part of the playground equipment, is included in this recall. The swing’s plastic seat is cream in color with black hanging side ropes and hardware. Both playsets have a black metal frame and a shade cover and were sold in varying sizes and configurations. The Max 2.1 swing sets have an overhead bar for hanging add-on accessories and a built-in soccer goal. The Quest 2.1 monkey bar playsets have a climbing frame with overhead horizontal monkey bars and attachment points for the add-on accessories.",
