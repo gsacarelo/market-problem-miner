@@ -1,8 +1,80 @@
 {
   "source": "cpsc",
   "topic_id": "hydration-bottles-problems",
-  "fetched_at": "2026-12-19T21:04:58.329Z",
+  "fetched_at": "2027-01-02T02:33:03.447Z",
   "items": [
+    {
+      "id": 11124,
+      "text": "Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard — This recall involves Amazon Essentials Unisex Kids’ Garden Clogs, model number AEUC32089F25. The clogs are made of plastic molded EVA with ventilation holes on the sides and plastic rivets attached to the strap. They were sold in infant sizes 0 to 6 months and toddler sizes 6.5 to 11 in nine colors: black, blue, lavender, navy, pink, red, red/white/navy multi, tan and white. The shoe size and the manufacturing lot code C25112524BNX are printed on the strap.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Amazon Essentials Unisex Kids’ Garden Clogs"
+    },
+    {
+      "id": 11123,
+      "text": "Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Panta-branded adult portable bed rails. The single-bar metal bed rails have rounded dark gray foam rubber handle grips and a black fabric storage pouch. The bed rails measure about 39.57 inches tall by 12.4 inches wide and weigh about 6 pounds. “Panta” is printed on the rail’s storage pouch. This recall involves bedrails with a single bar only.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Panta Adult Portable Bed Rails"
+    },
+    {
+      "id": 11120,
+      "text": "Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban — This recall involves the CHAOZI0-branded Undertale Flower Plush Toys. The flower-shaped toys have yellow petals, a white face with a black mouth and black eyes, and a green stem. The toys have a clear plastic suction cup at the top.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "CHAOZI0 Undertale Flower Plush Toys"
+    },
+    {
+      "id": 11122,
+      "text": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear — This recall involves Jimonda-branded pajama sets. The long-sleeve top and matching pants pajamas were sold in pink, blue, green, brown and in sizes 7/8 through 12/13 years. “Jimonda” and the size are printed on the pajamas’ neck label.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Jimonda Children’s Pajama Sets"
+    },
+    {
+      "id": 11125,
+      "text": "Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys — This recall involves the Majabike 7-in-1 Montessori Baby Teething Toy Set. The set comes with a pull string teether toy, six soft blocks, six stacking cups, six stacking rings, six matching eggs, three suction spinners and a sensory exploration box with six blocks. The violative pull string teething toy has a yellow star-shaped disc with a yellow ball in the middle and six long, silicone pull strings of various colors running through the ball. “Model NO. PX40” is printed on the bottom of the product packaging.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40"
+    },
+    {
+      "id": 11126,
+      "text": "Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard — This recall involves Pearhead Christmas-themed teething toys. The teething toys are sold as a reindeer with model number 51318, and Santa with model number 51314. The model numbers are printed on the care tag sewn into the right side of the plush body and on the packaging card in the barcode section on the back. The reindeer teether has a tan and white body and a Santa hat, is holding a plush present, and has a white silicone bubble ring on one side. The Santa teether has a red velvet suit and a hat, holds a blue present, and has a white silicone bubble ring on one side.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Pearhead Reindeer and Santa Plush Teether Toys"
+    },
+    {
+      "id": 11121,
+      "text": "Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Siebenschläfer-branded adult portable bed rails, model HC033, for use on adult beds. The recalled bed rails are made of alloy steel with rounded gray foam rubber handle grips. The bed rails measure 20.8 inches tall by 29 inches wide. The bed rails have the model number “HC033” printed on a label located on the side of the bed rail handle.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Siebenschläfer Adult Portable Bed Rails, model HC033"
+    },
+    {
+      "id": 11119,
+      "text": "Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban — This recall involves the Vevor Kids Wiggle Car, model HD-6003S. The ride-on children’s toy is red and consists of tools, screws, PU wheels, a fabric seat, a footrest with red PVC plastic, an extension, a handlebar with red PVC plastic, a brake handle covered with black foam and a lengthened extension. The extension bar has the model number “HD-6003S” and a black and white sticker on it. The black and red seat is made of PVC and reads “WAVE ROLLER”. The retail box reads “VEVOR TOUGH TOOLS, HALF PRICE”.",
+      "timestamp": "2026-12-31T00:00:00",
+      "lang": "en",
+      "hazard": null,
+      "remedy": null,
+      "product": "Vevor Kid’s Wiggle Car Ride-on Toys"
+    },
     {
       "id": 11101,
       "text": "American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard — This recall involves Vuly Play’s home playground equipment: the Vuly Max 2.1 swing sets and the Quest 2.1 monkey bar playsets. Only the sets’ swing seat, sold individually as an add-on accessory and as part of the playground equipment, is included in this recall. The swing’s plastic seat is cream in color with black hanging side ropes and hardware. Both playsets have a black metal frame and a shade cover and were sold in varying sizes and configurations. The Max 2.1 swing sets have an overhead bar for hanging add-on accessories and a built-in soccer goal. The Quest 2.1 monkey bar playsets have a climbing frame with overhead horizontal monkey bars and attachment points for the add-on accessories.",
@@ -299,123 +371,6 @@
       "hazard": null,
       "remedy": null,
       "product": "2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles"
-    },
-    {
-      "id": 11080,
-      "text": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards — This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), and the Model number A3305 printed on the back of the product. Only products with model number A3305 are included in this recall.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "AnkerWork S500 Portable Conference Speakers"
-    },
-    {
-      "id": 11081,
-      "text": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs — This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001). They were sold in green, pink and gray and have a matching plastic seat frame, metal legs, a tray, cushioned seat insert and a footrest. The high chair converts into a toddler arm chair, baby dining chair, and baby rocking chair.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "Harppa 4-in-1 Convertible High Chairs"
-    },
-    {
-      "id": 11084,
-      "text": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard — This recall involves MAXX STEP Double and Triple Climbing Stick Aiders. The products are tree ladders that come with two or three step plates connected by a support rope. The double step plates are Model 1352 and the triple step plates are Model 1353. The model numbers can be found on the packaging. “MAXX STEP AIDER” is printed on the front of each step, and the serial number is engraved on the underside. The first four digits of the serial number indicate the month and year of production. For example, 0726-00530, “0726” indicates July 2026. All MAXX STEP aiders with serial numbers whose first four digits end in “26” are included in the recall.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "MAXX STEP Double and Triple Climbing Stick Aiders"
-    },
-    {
-      "id": 11082,
-      "text": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard — This recall involves LeMieux Junior Vector Balance Stirrups. The stirrups are made of aluminum and feature a hinged release arm on the outer side that is designed to open in the event of some falls. The recalled stirrups were sold in one junior size and in aluminum (gray), black, and rose gold colors.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "LeMieux Junior Vector Balance Stirrups"
-    },
-    {
-      "id": 11085,
-      "text": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban — This recall involves 509 branded Youth Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Black Camouflage, Black Legacy (Black), Black/Red, Emerald (Teal/Black), Legacy (Black/White), Sharkskin (Blue/Red), Speedsta Coral (Black/Teal/Coral), and Teal Maroon. The 509 logo and “FIVE O NINE” are printed on the 509 helmets. This recall also involves 509 for Polaris Youth branded Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Gray, Black/Red, and Black. The 509 logo and “Polaris” are printed on the 509 for Polaris helmets.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets"
-    },
-    {
-      "id": 11083,
-      "text": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers — This recall involves Sonew One Step Hair Dryer and Styler, model number XR-8801. The hair dryers are black hot air dryer paddle brushes with pink brush bristles. There are three heat settings on the hair dryers. XRUI and the model name XR-8801 are printed on the top of the product packaging.",
-      "timestamp": "2026-12-03T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers"
-    },
-    {
-      "id": 11078,
-      "text": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "HOMEAL Adult Portable Bed Rails"
-    },
-    {
-      "id": 11073,
-      "text": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans — This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "Justforjoyful Farm Animals Refrigerator Magnets"
-    },
-    {
-      "id": 11075,
-      "text": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs — This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1. The youth ATVs come in red and blue colors and have either “MXMOTO” and “MX49” or “MXRACING” and “MX49-A1” decals on the ATV’s main body. The ATVs have an identification plate with the model numbers “MX49-A2” or “MX49-A1” under the front fender attached to the frame. The recalled ATVs were sold with safety gear including chest protector, elbow pads, and knee pads.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "YATORP MXMOTO and MXRACING Youth All-Terrain Vehicles (ATVs)"
-    },
-    {
-      "id": 11076,
-      "text": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails — This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "Easymake Adult Portable Bed Rails"
-    },
-    {
-      "id": 11077,
-      "text": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard — This recall involves the VerticalBase doorframe mounted support system designed to hold a climbing training hangboard for hanging exercises. The system includes safety clamps and the hangboard is sold separately. The products were sold as ASIN B0FNS2SNSX and EAN 3760305272935 which are printed on the side of the product packaging.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "YY Vertical VerticalBase Hangboard Doorway Mount Holders"
-    },
-    {
-      "id": 11074,
-      "text": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO — This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03. The detectors are 4-in-1 plug in CO and natural gas detectors. The KH158 model is rounded at the top and bottom and has a matte gray or a white plastic housing with a glossy black digital display in front. The Steadfast logo is printed on the front of units with gray housing. The GC03 model is rectangular, with a black housing and a glossy black digital display in front. The model number is located on the white label on the back (plug side).",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors"
-    },
-    {
-      "id": 11079,
-      "text": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard — This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
-      "timestamp": "2026-11-25T00:00:00",
-      "lang": "en",
-      "hazard": null,
-      "remedy": null,
-      "product": "Zero XB and XE Electric Off-Road Motorcycles"
     }
   ]
 }
